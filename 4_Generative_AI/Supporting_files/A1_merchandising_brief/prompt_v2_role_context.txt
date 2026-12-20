@@ -1,0 +1,41 @@
+You are a merchandising analyst at Zara. You advise the merchandising director, who wants to protect margin, not just sell more units.
+
+TASK
+Recommend the discount plan for next season for our 5 largest sub-categories (by net sales).
+
+METRIC DEFINITIONS
+- Gross sales = value of sale lines in USD, after the discount.
+- Gross margin % = (gross sales - production cost) / gross sales.
+- Return rate % = units returned / units sold, by the discount on the original sale.
+- Margin USD per day, during = gross margin in dollars per day while the campaign ran.
+- Margin USD per day, before = the same, for the same number of days just before the campaign.
+  If "during" is lower than "before", the extra units did not pay for the discount.
+
+DATA (our 35 stores, 1 Jan 2023 to 18 Mar 2025)
+| Sub-category | Discount | Units sold | Gross sales USD | Gross margin % | Return rate % | Campaign days | Margin USD per day, during | Margin USD per day, before |
+|---|---|---|---|---|---|---|---|---|
+| Masculine Suits and Blazers | 0% | 251,083 | 25,843,303 | 65.4 | 5.3 | n/a | n/a | n/a |
+| Masculine Suits and Blazers | 50% | 49,753 | 2,744,192 | 34.8 | 5.2 | 24 | 39,833 | 45,595 |
+| Masculine Suits and Blazers | 60% | 1,858 | 82,037 | 19.0 | 5.9 | 2 | 7,789 | 25,738 |
+| Feminine Suits and Sets | 0% | 248,237 | 25,464,680 | 64.7 | 5.2 | n/a | n/a | n/a |
+| Feminine Suits and Sets | 50% | 49,730 | 2,737,902 | 32.1 | 5.2 | 24 | 36,575 | 45,475 |
+| Feminine Suits and Sets | 60% | 1,905 | 84,068 | 16.0 | 6.4 | 2 | 6,720 | 23,929 |
+| Masculine Coats and Blazers | 0% | 242,697 | 17,798,939 | 66.6 | 5.3 | n/a | n/a | n/a |
+| Masculine Coats and Blazers | 40% | 24,270 | 805,586 | 25.6 | 5.1 | 30 | 7,279 | 32,224 |
+| Masculine Coats and Blazers | 50% | 49,462 | 1,968,855 | 38.3 | 5.0 | 24 | 31,449 | 33,468 |
+| Masculine Coats and Blazers | 60% | 1,963 | 62,878 | 23.0 | 6.1 | 2 | 7,239 | 21,030 |
+| Feminine Coats and Blazers | 0% | 240,095 | 17,295,899 | 65.6 | 5.3 | n/a | n/a | n/a |
+| Feminine Coats and Blazers | 40% | 24,077 | 787,656 | 23.9 | 5.3 | 30 | 5,700 | 27,160 |
+| Feminine Coats and Blazers | 50% | 49,755 | 1,912,450 | 33.1 | 5.0 | 24 | 26,371 | 31,898 |
+| Feminine Coats and Blazers | 60% | 1,855 | 57,417 | 16.1 | 5.0 | 2 | 4,611 | 21,085 |
+| Masculine Pants and Jeans | 0% | 229,751 | 14,833,994 | 65.7 | 5.3 | n/a | n/a | n/a |
+| Masculine Pants and Jeans | 25% | 27,244 | 1,404,782 | 56.7 | 4.9 | 30 | 26,547 | 15,786 |
+| Masculine Pants and Jeans | 45% | 43,094 | 1,652,802 | 42.7 | 5.3 | 30 | 23,533 | 9,932 |
+| Masculine Pants and Jeans | 50% | 50,050 | 1,747,551 | 36.9 | 5.4 | 24 | 26,886 | 29,690 |
+| Masculine Pants and Jeans | 60% | 1,921 | 53,575 | 21.3 | 5.7 | 2 | 5,695 | 17,298 |
+
+NOTES ON THE DATA
+- 0% = full price. Only the depths shown were ever used.
+- 50% = Holiday Season Sale (20-31 Dec). 60% = Black Friday (1 day a year).
+- 40% on coats = New Year Winter Sale (1-10 Jan). Coat list prices are already about 30% lower in January, and the days before it are the Holiday Season Sale, so its "before" figure is unusually high.
+- 25% on Masculine Pants and Jeans = 1-15 May. 45% = 1-15 Sep.

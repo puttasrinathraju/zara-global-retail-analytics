@@ -1,0 +1,111 @@
+Category,Sub Category,top5_rank,discount_pct,units,gross_sales_usd,gross_margin_pct,return_rate_pct,campaign_days,margin_per_day_during,margin_per_day_before
+Masculine,Suits and Blazers,1.0,0,251083,25843303,65.4,5.3,,,
+Masculine,Suits and Blazers,1.0,50,49753,2744192,34.8,5.2,24.0,39833.0,45595.0
+Masculine,Suits and Blazers,1.0,60,1858,82037,19.0,5.9,2.0,7789.0,25738.0
+Feminine,Suits and Sets,2.0,0,248237,25464680,64.7,5.2,,,
+Feminine,Suits and Sets,2.0,50,49730,2737902,32.1,5.2,24.0,36575.0,45475.0
+Feminine,Suits and Sets,2.0,60,1905,84068,16.0,6.4,2.0,6720.0,23929.0
+Masculine,Coats and Blazers,3.0,0,242697,17798939,66.6,5.3,,,
+Masculine,Coats and Blazers,3.0,40,24270,805586,25.6,5.1,30.0,7279.0,32224.0
+Masculine,Coats and Blazers,3.0,50,49462,1968855,38.3,5.0,24.0,31449.0,33468.0
+Masculine,Coats and Blazers,3.0,60,1963,62878,23.0,6.1,2.0,7239.0,21030.0
+Feminine,Coats and Blazers,4.0,0,240095,17295899,65.6,5.3,,,
+Feminine,Coats and Blazers,4.0,40,24077,787656,23.9,5.3,30.0,5700.0,27160.0
+Feminine,Coats and Blazers,4.0,50,49755,1912450,33.1,5.0,24.0,26371.0,31898.0
+Feminine,Coats and Blazers,4.0,60,1855,57417,16.1,5.0,2.0,4611.0,21085.0
+Masculine,Pants and Jeans,5.0,0,229751,14833994,65.7,5.3,,,
+Masculine,Pants and Jeans,5.0,25,27244,1404782,56.7,4.9,30.0,26547.0,15786.0
+Masculine,Pants and Jeans,5.0,45,43094,1652802,42.7,5.3,30.0,23533.0,9932.0
+Masculine,Pants and Jeans,5.0,50,50050,1747551,36.9,5.4,24.0,26886.0,29690.0
+Masculine,Pants and Jeans,5.0,60,1921,53575,21.3,5.7,2.0,5695.0,17298.0
+Children,Accessories,,0,77168,1415769,66.4,5.3,,,
+Children,Accessories,,20,20784,332182,60.0,5.5,20.0,9964.0,1928.0
+Children,Accessories,,25,15127,222754,59.9,4.9,30.0,4444.0,1499.0
+Children,Accessories,,50,16480,163044,35.4,5.4,24.0,2408.0,2763.0
+Children,Accessories,,60,638,5152,21.4,7.2,2.0,552.0,1649.0
+Children,Baby (0-12 months),,0,82354,2580753,67.3,5.3,,,
+Children,Baby (0-12 months),,50,16359,274718,40.6,5.1,24.0,4648.0,4757.0
+Children,Baby (0-12 months),,60,646,8799,26.8,6.3,2.0,1181.0,2754.0
+Children,Coats,,0,75533,4283254,65.7,5.2,,,
+Children,Coats,,40,19183,485917,22.5,5.1,30.0,3811.0,7495.0
+Children,Coats,,45,33820,1112294,42.1,5.0,30.0,15614.0,2748.0
+Children,Coats,,50,16341,487912,36.1,5.0,24.0,7335.0,8102.0
+Children,Coats,,60,636,15278,18.4,5.5,2.0,1403.0,5480.0
+Children,"Girl and Boy (1-5 years, 6-14 years)",,0,71018,3323953,65.3,5.4,,,
+Children,"Girl and Boy (1-5 years, 6-14 years)",,25,15241,564531,56.4,4.9,30.0,10622.0,3821.0
+Children,"Girl and Boy (1-5 years, 6-14 years)",,35,65900,2138572,49.9,5.1,51.0,20929.0,3499.0
+Children,"Girl and Boy (1-5 years, 6-14 years)",,45,34147,959923,41.8,5.2,30.0,13377.0,2369.0
+Children,"Girl and Boy (1-5 years, 6-14 years)",,50,16371,418245,36.0,5.4,24.0,6274.0,7058.0
+Children,"Girl and Boy (1-5 years, 6-14 years)",,60,673,13848,19.7,5.3,2.0,1364.0,4402.0
+Children,Pajamas,,0,80177,2468199,66.3,5.2,,,
+Children,Pajamas,,25,15232,382949,56.5,4.6,30.0,7211.0,2508.0
+Children,Pajamas,,50,16449,265974,38.9,5.3,24.0,4308.0,4628.0
+Children,Pajamas,,60,641,8204,23.7,4.7,2.0,973.0,2906.0
+Children,Sweaters,,0,77587,3209919,65.6,5.2,,,
+Children,Sweaters,,20,20948,734452,59.5,5.4,20.0,21843.0,4242.0
+Children,Sweaters,,40,19042,350535,23.4,5.1,30.0,2663.0,5320.0
+Children,Sweaters,,50,16375,356823,34.9,5.0,24.0,5183.0,6059.0
+Children,Sweaters,,60,595,10399,17.0,6.1,2.0,883.0,3763.0
+Feminine,Accessories,,0,124421,2228062,65.0,5.3,,,
+Feminine,Accessories,,50,24647,235107,34.8,5.4,24.0,3407.0,3973.0
+Feminine,Accessories,,60,901,6869,16.8,8.0,2.0,576.0,2556.0
+Feminine,Dresses and Jumpsuits,,0,212235,12924150,65.0,5.3,,,
+Feminine,Dresses and Jumpsuits,,25,21082,1050698,56.8,4.9,30.0,19905.0,14772.0
+Feminine,Dresses and Jumpsuits,,35,44181,1911184,50.2,5.3,51.0,18826.0,13907.0
+Feminine,Dresses and Jumpsuits,,45,32961,1174171,40.5,5.0,30.0,15835.0,9398.0
+Feminine,Dresses and Jumpsuits,,50,49078,1587895,34.2,5.3,24.0,22658.0,26789.0
+Feminine,Dresses and Jumpsuits,,60,1895,49020,17.8,6.2,2.0,4360.0,15628.0
+Feminine,Lingerie and Pajamas,,0,124655,3890048,65.6,5.3,,,
+Feminine,Lingerie and Pajamas,,50,24814,409438,34.4,5.0,24.0,5862.0,6859.0
+Feminine,Lingerie and Pajamas,,60,975,12849,16.5,6.7,2.0,1060.0,3973.0
+Feminine,Pants and Jeans,,0,246974,16526730,66.0,5.3,,,
+Feminine,Pants and Jeans,,50,49425,1726609,34.8,5.2,24.0,25036.0,28895.0
+Feminine,Pants and Jeans,,60,1881,53143,18.2,5.9,2.0,4823.0,18807.0
+Feminine,Shirts and Blouses,,0,220831,9033480,66.5,5.3,,,
+Feminine,Shirts and Blouses,,35,44256,1258115,50.7,4.9,51.0,12498.0,9307.0
+Feminine,Shirts and Blouses,,45,32687,799712,44.9,5.5,30.0,11964.0,6059.0
+Feminine,Shirts and Blouses,,50,49553,1095038,39.4,5.1,24.0,17962.0,19100.0
+Feminine,Shirts and Blouses,,60,1912,33803,23.1,5.2,2.0,3900.0,11248.0
+Feminine,Skirts and Shorts,,0,226211,6949286,64.9,5.3,,,
+Feminine,Skirts and Shorts,,25,20973,518025,56.8,5.0,30.0,9813.0,7207.0
+Feminine,Skirts and Shorts,,45,33113,601045,39.6,5.4,30.0,7938.0,4601.0
+Feminine,Skirts and Shorts,,50,49339,812174,33.5,5.1,24.0,11352.0,13558.0
+Feminine,Skirts and Shorts,,60,1841,24027,16.7,5.7,2.0,2011.0,8140.0
+Feminine,Sportswear,,0,237712,10919444,66.6,5.3,,,
+Feminine,Sportswear,,20,26285,1026112,60.9,5.4,20.0,31256.0,14072.0
+Feminine,Sportswear,,50,49695,1198535,36.8,5.4,24.0,18358.0,20364.0
+Feminine,Sportswear,,60,1898,36851,20.1,5.4,2.0,3701.0,12469.0
+Feminine,Sweaters and Knitwear,,0,232065,10982264,65.8,5.3,,,
+Feminine,Sweaters and Knitwear,,20,26237,1065843,59.3,5.4,20.0,31625.0,14459.0
+Feminine,Sweaters and Knitwear,,40,23740,497712,21.3,5.3,30.0,3740.0,17895.0
+Feminine,Sweaters and Knitwear,,50,48877,1225367,34.0,5.2,24.0,17384.0,20672.0
+Feminine,Sweaters and Knitwear,,60,1941,39051,16.9,6.4,2.0,3290.0,12238.0
+Feminine,T-shirts and Tops,,0,238967,6735961,66.0,5.4,,,
+Feminine,T-shirts and Tops,,25,20850,473904,55.7,4.6,30.0,8805.0,6710.0
+Feminine,T-shirts and Tops,,50,49162,738799,38.4,5.0,24.0,11818.0,12631.0
+Feminine,T-shirts and Tops,,60,2027,24495,23.4,6.6,2.0,2871.0,7645.0
+Masculine,Accessories,,0,124914,2166588,64.7,5.3,,,
+Masculine,Accessories,,50,24394,222895,32.3,5.3,24.0,2997.0,3717.0
+Masculine,Accessories,,60,968,7175,14.2,6.8,2.0,510.0,2242.0
+Masculine,Shirts,,0,222984,6804853,66.4,5.3,,,
+Masculine,Shirts,,35,44192,946460,52.5,5.0,51.0,9751.0,7200.0
+Masculine,Shirts,,45,43426,775079,42.6,5.4,30.0,11005.0,4894.0
+Masculine,Shirts,,50,49304,802394,37.0,5.2,24.0,12378.0,13478.0
+Masculine,Shirts,,60,1927,25295,21.2,7.1,2.0,2677.0,7981.0
+Masculine,Sportswear,,0,242540,11464281,66.1,5.4,,,
+Masculine,Sportswear,,20,26064,1048580,60.4,5.5,20.0,31682.0,14687.0
+Masculine,Sportswear,,50,49560,1243596,36.3,5.5,24.0,18801.0,20968.0
+Masculine,Sportswear,,60,1920,38546,20.2,5.6,2.0,3887.0,12284.0
+Masculine,Sweaters and Sweatshirts,,0,235089,10987926,66.1,5.2,,,
+Masculine,Sweaters and Sweatshirts,,20,26445,1048222,60.7,5.7,20.0,31809.0,14743.0
+Masculine,Sweaters and Sweatshirts,,40,24609,514525,24.6,5.2,30.0,4322.0,19529.0
+Masculine,Sweaters and Sweatshirts,,50,49602,1223454,37.3,5.2,24.0,19024.0,20483.0
+Masculine,Sweaters and Sweatshirts,,60,1944,38132,21.7,6.3,2.0,4128.0,13378.0
+Masculine,T-shirts and Polos,,0,228193,8673751,67.1,5.3,,,
+Masculine,T-shirts and Polos,,25,27004,810303,58.3,4.8,30.0,15756.0,9098.0
+Masculine,T-shirts and Polos,,35,44554,1159090,52.5,5.1,51.0,11934.0,8769.0
+Masculine,T-shirts and Polos,,50,49870,1025907,39.5,5.2,24.0,16897.0,17935.0
+Masculine,T-shirts and Polos,,60,1954,31895,24.0,5.9,2.0,3829.0,10028.0
+Masculine,Underwear and Pajamas,,0,124501,3912503,66.3,5.4,,,
+Masculine,Underwear and Pajamas,,50,24621,409199,36.1,5.1,24.0,6162.0,6812.0
+Masculine,Underwear and Pajamas,,60,983,13124,19.3,6.2,2.0,1265.0,4541.0

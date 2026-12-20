@@ -1,0 +1,57 @@
+5121 | EN | Minor | Title case capitalization error | Children's Pajama With Fluorescent Stars Design | High
+4233 | PT | Minor | Gender agreement error (Lã is feminine) | Casual Lã Amarela Com Capuz | High
+4233 | ZH | Error | Car hood instead of garment hood | 休闲黄色羊毛连帽衫 | High
+3453 | FR | Error | Untranslated English word "Velvet" | Velours Noir Punk Avec Volants | High
+3453 | ES | Error | Untranslated English word "Velvet" | Terciopelo Negro Punk Con Volantes | High
+1429 | EN | Minor | Title case capitalization error | Children's Pajama With Hood Blouse And Fun Print | High
+1429 | FR | Error | "Capot" means car hood, not garment | Pyjama Pour Enfants Avec Chemisier à Capuche Et Imprimé Amusant | High
+1429 | ES | Minor | Wrong article "Y" instead of "E" | Pijama Infantil Con Blusa De Capucha E Impresión Divertida | High
+1429 | ZH | Error | Transliterated "hood" instead of garment hood | 儿童睡衣配连帽上衣和趣味印花 | High
+703 | EN | Error | "Stripped of" distorts "Despojado" (casual/relaxed) | Relaxed Silver Denim With Ruffles | High
+703 | DE | Error | "Gestreift" (striped) contradicts "Despojado" (casual) | Lässiger Silber-Denim Mit Rüschen | High
+703 | FR | Error | "Dépouillé de" distorts "Despojado" (casual) | Denim Argenté Décontracté Avec Volants | High
+703 | ES | Error | "Despojado de" means stripped, not casual | Denim Plateado Casual Con Volantes | High
+703 | ZH | Error | Missing "Despojado" (casual) and truncated phrasing | 休闲银色牛仔荷叶边外套 | Medium
+652 | PT | Minor | Gender agreement error (Jeans masculine) | Casual Jeans Amarelos Com Zíper | High
+347 | DE | Error | "Weibliche" means female traits, not women's | Damen-Fitness-Set | High
+2915 | ZH | Error | Missing "lace" (renda/dentelle) in translation | 高科技米色蕾丝连帽款 | High
+5782 | EN | Error | "Income" mistranslates "renda" (lace) | Breastfeeding Bra With Lace Details | High
+5782 | DE | Error | "Einkommensdetails" means income, not lace | Still-BH Mit Spitzendetails | High
+5782 | FR | Error | "Revenu" means income, not lace | Soutien-Gorge D'Allaitement Avec Détails En Dentelle | High
+5782 | ES | Error | "Ingresos" means income, not lace | Sujetador De Lactancia Con Detalles De Encaje | High
+5782 | ZH | Error | "收入" means income, not lace | 带有蕾丝细节的哺乳胸罩 | High
+1934 | ZH | Error | Missing "wide straps" feature | 宽肩带棉质胸罩 | High
+7391 | EN | Error | Sub-category is skirts/shorts, not jeans | Men's Shorts With Modern Cutouts | Medium
+7391 | PT | Error | Sub-category is skirts/shorts, not jeans | Shorts Jeans Masculino Com Recortes Modernos | Medium
+7391 | DE | Error | Sub-category is skirts/shorts, not jeans | Herren-Jeansshorts Mit Modernen Ausschnitten | Medium
+7391 | FR | Error | Sub-category is skirts/shorts, not jeans | Short En Jean Masculin Avec Découpes Modernes | Medium
+7391 | ES | Error | Sub-category is skirts/shorts, not jeans | Shorts De Mezclilla Para Hombre Con Recortes Modernos | Medium
+7391 | ZH | Error | Sub-category is skirts/shorts, not jeans | 男士现代镂空牛仔短裤 | Medium
+5367 | DE | Error | "Ledersack" means leather sack, not sling bag | Leder-Umhängetasche Mit Verstellbarem Riemen | High
+276 | EN | Error | Sub-category is pants/jeans, not high collar | Male Jeans With High Waist | Low
+276 | ES | Error | Untranslated Portuguese phrase left in Spanish | Jeans Masculinos Con Cintura Alta | High
+15118 | ZH | Error | "引擎盖" means car hood, not garment | 经典勃艮第红棉质连帽外套 | High
+12233 | EN | Error | Word-order awkwardness; missing "with" | Sports Blue Jacquard With Embroidery | Medium
+12233 | DE | Error | Untranslated English words "Sports" and "Blue" | Sport-Jacquard Blau Bestickt | High
+12233 | FR | Error | Untranslated English words "Sports" and "Blue" | Jacquard Bleu Sport Brodé | High
+12233 | ES | Error | Untranslated English words "Sports" and "Blue" | Jacquard Azul Deportivo Bordado | High
+12233 | ZH | Error | Untranslated English words "Jacquard" and "Blue" | 运动蓝色提花刺绣款 | Medium
+10154 | EN | Error | "Loop" mistranslates "laço" (bow/tie) | Streetwear Green Cotton With Bow | Medium
+10154 | DE | Error | Untranslated English words "Streetwear" and "Green" | Streetwear Grünes Baumwollteil Mit Schleife | Medium
+10154 | FR | Error | Untranslated English word "Streetwear" | Coton Vert Streetwear Avec Nœud | Medium
+10154 | ES | Error | Missing "Streetwear" style term | Algodón Verde Urbano Con Lazo | Medium
+6460 | DE | Error | "Bogen" means archery bow, not ribbon | Klassischer Türkiser Strick Mit Schleife | High
+6460 | FR | Error | "Arc" means arch/bow weapon, not ribbon | Tricot Turquoise Classique Avec Nœud | High
+6460 | ES | Error | "Arco" means arch/bow weapon, not ribbon | Tricot Turquesa Clásico Con Lazo | High
+6460 | ZH | Error | "弓" means archery bow, not ribbon | 经典绿松石针织蝴蝶结款 | High
+13507 | EN | Error | Non-existent/mistranslated word "Burdad" (embroidered) | Casual Beige Nylon Embroidered | High
+13507 | DE | Error | Non-existent word "Burdad" and untranslated "Bege" | Lässiges Beige-Nylon Bestickt | High
+13507 | FR | Error | Non-existent word "Burdad" and untranslated "Bege" | Nylon Beige Décontracté Brodé | High
+13507 | ZH | Error | Untranslated English/Portuguese word "Bege" and "Burdad" | 休闲米色尼龙刺绣款 | High
+14182 | EN | Error | Missing "printed" (estampado) feature | Luxurious Printed Silver Linen | High
+14182 | DE | Error | Missing "printed" (estampado) feature | Luxuriöses Bedrucktes Silber-Leinen | High
+14182 | FR | Error | Non-existent word "Lécharmane" and missing "printed" | Lin Argenté Imprimé Luxueux | High
+14182 | ES | Error | Missing "printed" (estampado) feature | Lino Plateado Estampado De Lujo | High
+14182 | ZH | Error | Missing "printed" (estampado) feature | 豪华印花银色亚麻款 | High
+1605 | DE | Error | "Nach Komfort" is ungrammatical machine translation | Herren-Mikrofaser-Boxershorts Für Ganztägigen Komfort | High
+1605 | ES | Error | Untranslated Portuguese text left in Spanish | Bóxer Masculino De Microfibra Para Todo El Día | High

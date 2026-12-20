@@ -1,0 +1,29 @@
+4233 | ZH | 引擎盖 means car hood, not clothing hood | 休闲黄色羊毛连帽衫 | High
+3453 | FR | Untranslated English word velvet | Velours Noir Punk Avec Volants | High
+3453 | ES | Untranslated English word velvet | Terciopelo Negro Punk Con Volantes | High
+1429 | FR | Capot means car hood, not clothing hood | Pyjama Pour Enfants Avec Chemisier À Capuche Et Imprimé Amusant | High
+1429 | ZH | 胡德 is phonetic transliteration, not hood | 儿童睡衣配连帽上衣和趣味印花 | High
+703 | DE | Gestreift means striped, not stripped | Aus Silbernem Denim Mit Rüschen | High
+703 | ZH | Missing stripped and denim concepts | 银色牛仔荷叶边外套 | Medium
+347 | DE | Unnatural literal translation of female | Damen-Fitness-Set | High
+347 | ES | Unnatural Portuguese form feminino used | Conjunto De Fitness Femenino | High
+2915 | ZH | Missing lace and design words | 高科技米色连帽蕾丝款 | Medium
+5782 | DE | Einkommensdetails means income, not lace | Still-BH Mit Spitzendetails | High
+5782 | FR | Revenu means income, not lace | Soutien-Gorge D'Allaitement Avec Détails En Dentelle | High
+5782 | ES | Ingresos means income, not lace | Sujetador De Lactancia Con Detalles De Encaje | High
+5782 | ZH | 收入细节 means income, not lace | 带蕾丝细节的哺乳文胸 | High
+1934 | ZH | Missing wide straps details | 宽肩带纯棉文胸 | High
+5367 | DE | Ledersack means leather sack, not slingbag | Leder-Umhängetasche Mit Verstellbarem Riemen | High
+5367 | FR | Fronde means slingshot, not slingbag | Sac Bandoulière En Cuir Avec Sangle Réglable | High
+276 | ES | Untranslated Portuguese phrase leaked | Jeans Masculinos Con Cuello Alto | High
+15118 | ZH | 引擎盖 means car hood, not hood | 经典酒红色连帽棉质外套 | High
+10154 | ZH | Missing streetwear context, literal cotton | 街头风绿色循环棉T恤 | Medium
+6460 | FR | Arc means arch or bow weapon | Tricot Turquoise Classique Avec Nœud | High
+6460 | ES | Arco means arch, not bow | Tricot Turquesa Clásico Con Lazo | High
+6460 | ZH | 三角形 means triangle, literal bow | 经典绿松石针织蝴蝶结外套 | High
+13507 | DE | Untranslated typo burdad | Lässiges Nylon In Beige Bestickt | High
+13507 | FR | Untranslated typo burdad | Nylon Décontracté Beige Brodé | High
+13507 | ZH | Untranslated typo burdad | 休闲米色刺绣尼龙衫 | High
+14182 | PT | Extra word estampado not in EN | Luxuoso Linho Prateado | High
+14182 | FR | Non-word lécharmane instead of luxurious | Luxueux Lin Argenté | High
+1605 | ES | Untranslated Portuguese phrase leaked | Bóxer De Microfibra Para Hombre Para Todo El Día | High

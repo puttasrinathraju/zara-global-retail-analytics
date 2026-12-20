@@ -1,0 +1,29 @@
+You write SQL for MySQL 8.0. Write one query for each of the 3 questions below.
+
+SCHEMA (database zara)
+transactions(tx_id INT PK, invoice_id VARCHAR, line_no TINYINT UNSIGNED, customer_id MEDIUMINT UNSIGNED, product_id SMALLINT UNSIGNED, size VARCHAR, color VARCHAR, unit_price DECIMAL(10,2), quantity TINYINT UNSIGNED, tx_datetime DATETIME, discount DECIMAL(3,2), line_total DECIMAL(10,2), store_id TINYINT UNSIGNED, employee_id SMALLINT UNSIGNED, currency ENUM('USD','EUR','GBP','CNY'), sku VARCHAR, transaction_type ENUM('Sale','Return'), payment_method ENUM('Cash','Credit Card'), invoice_total DECIMAL(12,2))
+products(product_id PK, category, sub_category, description_en, production_cost DECIMAL(8,2))
+stores(store_id PK, country, city, store_name, number_of_employees)
+customers(customer_id PK, city, country, gender, date_of_birth)
+exchange_rates(currency PK, rate_to_usd)
+
+EXCHANGE RATES (1 unit in USD): USD 1.00, EUR 1.08, GBP 1.27, CNY 0.14
+
+METRIC DEFINITIONS
+- Line Total (USD) = line_total x rate for its currency.
+- Gross sales = sum of Line Total (USD) on Sale lines.
+- Refunds = sum of Line Total (USD) on Return lines, after removing duplicate returns, shown as a positive number.
+- Net sales = gross sales - refunds.
+- Cost of goods = production_cost x quantity on Sale lines (production_cost is already in USD).
+- Gross margin % = (gross sales - cost of goods) / gross sales.
+- Discount depth = the discount on a sale line: 0 (full price) to 0.60.
+- Return rate (units) = units returned / units sold. Return rate (value) = refunds / gross sales.
+- Days to return = return date - date of the matching sale (same invoice number and product_id).
+- RFM as of 18 Mar 2025: Recency = days since last sale, Frequency = number of sale invoices, Monetary = gross sales.
+
+QUESTIONS
+Q3. For each discount depth: sale lines, units, gross sales and gross margin %.
+Q6. Return rate (units and value) by the original sale's discount depth, and the average days to return. Link each return to its sale through the invoice number and product_id.
+Q8. RFM for each active customer, scored 1-5 with NTILE(5). Group customers into segments and return each segment's customer count and share of net sales.
+
+Give only the 3 queries, each in its own code block.

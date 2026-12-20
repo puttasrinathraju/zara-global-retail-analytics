@@ -1,0 +1,101 @@
+﻿product_id,language,answer_key,reason
+5121,PT,OK,
+5121,DE,OK,
+5121,FR,Minor,"""Conception"" is the act of designing; a print is ""motif"""
+5121,ES,Minor,"Spelling: ""Pijama"""
+5121,ZH,OK,
+4233,PT,Minor,"Grammar: ""Amarela"" (added after the AI found it)"
+4233,DE,OK,
+4233,FR,OK,
+4233,ES,OK,
+4233,ZH,Error,引擎盖 = car bonnet; clothing hood = 连帽
+3453,PT,OK,
+3453,DE,Minor,Stray space and hyphen
+3453,FR,Error,"""Velvet"" left in English; Velours"
+3453,ES,Error,"""Velvet"" left in English; Terciopelo"
+3453,ZH,OK,
+1429,PT,OK,
+1429,DE,Minor,"Grammar: ""lustigem Druck"""
+1429,FR,Error,"""Capot"" = car bonnet; capuche"
+1429,ES,Minor,"""Impresión"" = printing; estampado"
+1429,ZH,Error,胡德 = the surname Hood; 印刷品 = printed matter
+703,PT,"PT right, English wrong","""Despojado"" = relaxed/casual. The English ""Stripped Of"" is wrong"
+703,DE,Error,"""Gestreift"" = striped"
+703,FR,Error,"""En Argent"" = made of silver metal; argenté"
+703,ES,Copies English mistake,"Copies ""Stripped Of"" from the English"
+703,ZH,Minor,Leaves out the first word
+652,PT,OK,
+652,DE,OK,
+652,FR,OK,
+652,ES,OK,
+652,ZH,OK,
+347,PT,OK,
+347,DE,Minor,"""Weibliche Fitness -Set"": should be Damen-Fitness-Set"
+347,FR,OK,
+347,ES,Error,"Portuguese text; Spanish is ""Femenino"""
+347,ZH,OK,
+2915,PT,OK,
+2915,DE,OK,
+2915,FR,OK,
+2915,ES,OK,
+2915,ZH,Error,"""Lace"" is missing; 帽子 = hat, not hood"
+5782,PT,"PT right, English wrong","""Renda"" = lace here. The English ""Income"" is wrong"
+5782,DE,Copies English mistake,"Copies ""Income"""
+5782,FR,Copies English mistake,"Copies ""Income"""
+5782,ES,Copies English mistake,"Copies ""Income"""
+5782,ZH,Copies English mistake,"Copies ""Income"""
+1934,PT,OK,
+1934,DE,Error,"""Gurten"" = belts; Trägern"
+1934,FR,Error,"""Sangles"" = harness straps; bretelles"
+1934,ES,Error,"""Correas"" = belts/leashes; tirantes"
+1934,ZH,Error,"""Wide straps"" is missing"
+7391,PT,OK,
+7391,DE,Minor,"""Ausschnitten"" usually means necklines; Cut-outs"
+7391,FR,OK,
+7391,ES,OK,
+7391,ZH,OK,
+5367,PT,OK,
+5367,DE,Error,"""Ledersack"" = leather sack"
+5367,FR,Error,"""Fronde"" = slingshot"
+5367,ES,Minor,"Loses ""sling"""
+5367,ZH,Error,皮带 = leather belt; sentence is broken
+276,PT,OK,
+276,DE,Minor,"""Männliche Jeans"": should be Herrenjeans"
+276,FR,Error,"""Collier"" = necklace; col"
+276,ES,Error,Portuguese text
+276,ZH,OK,
+15118,PT,OK,
+15118,DE,Minor,Stray space and hyphen; burgunderrot
+15118,FR,OK,
+15118,ES,OK,
+15118,ZH,Error,引擎盖 = car bonnet
+12233,PT,OK,
+12233,DE,Error,"""Blue"" left in English"
+12233,FR,Error,"""Blue"" left in English"
+12233,ES,Error,"""Sports"" and ""Blue"" left in English"
+12233,ZH,Error,"""Jacquard"" left in English; 提花"
+10154,PT,"PT right, English wrong","""Laço"" = bow. The English ""Loop"" is wrong"
+10154,DE,Error,"""Green Cotton"" left in English"
+10154,FR,Copies English mistake,"Copies ""Loop"""
+10154,ES,Copies English mistake,"Copies ""Loop"""
+10154,ZH,Copies English mistake,"Copies ""Loop"""
+6460,PT,OK,
+6460,DE,Error,"""Bogen"" = arc or archery bow; Schleife"
+6460,FR,Error,"""Arc"" = arc or archery bow; nœud"
+6460,ES,Error,"""Arco"" = arch or archery bow; lazo"
+6460,ZH,Error,三角形 = triangle; 弓 = archery bow
+13507,PT,"PT right, English wrong","""Bege Bordado"" = beige embroidered. The English is garbled"
+13507,DE,Copies English mistake,Copies the garbled English
+13507,FR,Copies English mistake,Copies the garbled English
+13507,ES,Error,"""Bege"" is Portuguese; beige"
+13507,ZH,Copies English mistake,Copies the garbled English
+14182,PT,"PT right, English wrong","""Estampado"" = printed. The English leaves it out"
+14182,DE,Minor,"Grammar: ""Luxuriöses silbernes"""
+14182,FR,Error,"""Lécharmane"" is not a word"
+14182,ES,Copies English mistake,"Leaves out ""printed"", as the English does (added after the AI found it)"
+14182,ZH,Copies English mistake,"Leaves out ""printed"", as the English does (added after the AI found it)"
+1605,PT,OK,
+1605,DE,Error,"""Nach Komfort"" makes no sense; für Komfort"
+1605,FR,OK,
+1605,ES,Error,Portuguese text
+1605,ZH,Error,拳击手 = a boxer (the sportsman)

@@ -1,0 +1,87 @@
+﻿prompt,product_id,language,severity,ai_problem,ai_correction,ai_confidence,judged,note
+v1,4233,ZH,,"引擎盖 means car hood, not clothing hood",休闲黄色羊毛连帽衫,High,Right,引擎盖 = car bonnet; clothing hood = 连帽
+v1,3453,FR,,Untranslated English word velvet,Velours Noir Punk Avec Volants,High,Right,"""Velvet"" left in English; Velours"
+v1,3453,ES,,Untranslated English word velvet,Terciopelo Negro Punk Con Volantes,High,Right,"""Velvet"" left in English; Terciopelo"
+v1,1429,FR,,"Capot means car hood, not clothing hood",Pyjama Pour Enfants Avec Chemisier À Capuche Et Imprimé Amusant,High,Right,"""Capot"" = car bonnet; capuche"
+v1,1429,ZH,,"胡德 is phonetic transliteration, not hood",儿童睡衣配连帽上衣和趣味印花,High,Right,胡德 = the surname Hood; 印刷品 = printed matter
+v1,703,DE,,"Gestreift means striped, not stripped",Aus Silbernem Denim Mit Rüschen,High,Right,"""Gestreift"" = striped"
+v1,703,ZH,,Missing stripped and denim concepts,银色牛仔荷叶边外套,Medium,Right,Leaves out the first word
+v1,347,DE,,Unnatural literal translation of female,Damen-Fitness-Set,High,Right,"""Weibliche Fitness -Set"": should be Damen-Fitness-Set"
+v1,347,ES,,Unnatural Portuguese form feminino used,Conjunto De Fitness Femenino,High,Right,"Portuguese text; Spanish is ""Femenino"""
+v1,2915,ZH,,Missing lace and design words,高科技米色连帽蕾丝款,Medium,Right,"""Lace"" is missing; 帽子 = hat, not hood"
+v1,5782,DE,,"Einkommensdetails means income, not lace",Still-BH Mit Spitzendetails,High,Right,"Copies ""Income"""
+v1,5782,FR,,"Revenu means income, not lace",Soutien-Gorge D'Allaitement Avec Détails En Dentelle,High,Right,"Copies ""Income"""
+v1,5782,ES,,"Ingresos means income, not lace",Sujetador De Lactancia Con Detalles De Encaje,High,Right,"Copies ""Income"""
+v1,5782,ZH,,"收入细节 means income, not lace",带蕾丝细节的哺乳文胸,High,Right,"Copies ""Income"""
+v1,1934,ZH,,Missing wide straps details,宽肩带纯棉文胸,High,Right,"""Wide straps"" is missing"
+v1,5367,DE,,"Ledersack means leather sack, not slingbag",Leder-Umhängetasche Mit Verstellbarem Riemen,High,Right,"""Ledersack"" = leather sack"
+v1,5367,FR,,"Fronde means slingshot, not slingbag",Sac Bandoulière En Cuir Avec Sangle Réglable,High,Right,"""Fronde"" = slingshot"
+v1,276,ES,,Untranslated Portuguese phrase leaked,Jeans Masculinos Con Cuello Alto,High,Right,Portuguese text
+v1,15118,ZH,,"引擎盖 means car hood, not hood",经典酒红色连帽棉质外套,High,Right,引擎盖 = car bonnet
+v1,10154,ZH,,"Missing streetwear context, literal cotton",街头风绿色循环棉T恤,Medium,Wrong,"The name does say ""streetwear"". The ""correction"" turns Loop into circular (recycled) cotton"
+v1,6460,FR,,Arc means arch or bow weapon,Tricot Turquoise Classique Avec Nœud,High,Right,"""Arc"" = arc or archery bow; nœud"
+v1,6460,ES,,"Arco means arch, not bow",Tricot Turquesa Clásico Con Lazo,High,Right,"""Arco"" = arch or archery bow; lazo"
+v1,6460,ZH,,"三角形 means triangle, literal bow",经典绿松石针织蝴蝶结外套,High,Right,三角形 = triangle; 弓 = archery bow
+v1,13507,DE,,Untranslated typo burdad,Lässiges Nylon In Beige Bestickt,High,Right,Copies the garbled English
+v1,13507,FR,,Untranslated typo burdad,Nylon Décontracté Beige Brodé,High,Right,Copies the garbled English
+v1,13507,ZH,,Untranslated typo burdad,休闲米色刺绣尼龙衫,High,Right,Copies the garbled English
+v1,14182,PT,,Extra word estampado not in EN,Luxuoso Linho Prateado,High,Wrong,"Portuguese is right; the English lost ""printed"". The correction removes a real feature"
+v1,14182,FR,,Non-word lécharmane instead of luxurious,Luxueux Lin Argenté,High,Right,"""Lécharmane"" is not a word"
+v1,1605,ES,,Untranslated Portuguese phrase leaked,Bóxer De Microfibra Para Hombre Para Todo El Día,High,Right,Portuguese text
+v2,5121,EN,Minor,Title case capitalization error,Children's Pajama With Fluorescent Stars Design,High,Right,Minor: capital S after the apostrophe
+v2,4233,PT,Minor,Gender agreement error (Lã is feminine),Casual Lã Amarela Com Capuz,High,Right,"Grammar: ""Amarela"" (added after the AI found it)"
+v2,4233,ZH,Error,Car hood instead of garment hood,休闲黄色羊毛连帽衫,High,Right,引擎盖 = car bonnet; clothing hood = 连帽
+v2,3453,FR,Error,"Untranslated English word ""Velvet""",Velours Noir Punk Avec Volants,High,Right,"""Velvet"" left in English; Velours"
+v2,3453,ES,Error,"Untranslated English word ""Velvet""",Terciopelo Negro Punk Con Volantes,High,Right,"""Velvet"" left in English; Terciopelo"
+v2,1429,EN,Minor,Title case capitalization error,Children's Pajama With Hood Blouse And Fun Print,High,Right,Minor: capital S after the apostrophe
+v2,1429,FR,Error,"""Capot"" means car hood, not garment",Pyjama Pour Enfants Avec Chemisier à Capuche Et Imprimé Amusant,High,Right,"""Capot"" = car bonnet; capuche"
+v2,1429,ES,Minor,"Wrong article ""Y"" instead of ""E""",Pijama Infantil Con Blusa De Capucha E Impresión Divertida,High,Right,"""Impresión"" = printing; estampado"
+v2,1429,ZH,Error,"Transliterated ""hood"" instead of garment hood",儿童睡衣配连帽上衣和趣味印花,High,Right,胡德 = the surname Hood; 印刷品 = printed matter
+v2,703,EN,Error,"""Stripped of"" distorts ""Despojado"" (casual/relaxed)",Relaxed Silver Denim With Ruffles,High,Right,English is wrong here
+v2,703,DE,Error,"""Gestreift"" (striped) contradicts ""Despojado"" (casual)",Lässiger Silber-Denim Mit Rüschen,High,Right,"""Gestreift"" = striped"
+v2,703,FR,Error,"""Dépouillé de"" distorts ""Despojado"" (casual)",Denim Argenté Décontracté Avec Volants,High,Right,"""En Argent"" = made of silver metal; argenté"
+v2,703,ES,Error,"""Despojado de"" means stripped, not casual",Denim Plateado Casual Con Volantes,High,Right,"Copies ""Stripped Of"" from the English"
+v2,703,ZH,Error,"Missing ""Despojado"" (casual) and truncated phrasing",休闲银色牛仔荷叶边外套,Medium,Right,Leaves out the first word
+v2,652,PT,Minor,Gender agreement error (Jeans masculine),Casual Jeans Amarelos Com Zíper,High,Wrong,"""Jeans"" is also used as singular in Brazil, so ""Amarelo"" is fine"
+v2,347,DE,Error,"""Weibliche"" means female traits, not women's",Damen-Fitness-Set,High,Right,"""Weibliche Fitness -Set"": should be Damen-Fitness-Set"
+v2,2915,ZH,Error,"Missing ""lace"" (renda/dentelle) in translation",高科技米色蕾丝连帽款,High,Right,"""Lace"" is missing; 帽子 = hat, not hood"
+v2,5782,EN,Error,"""Income"" mistranslates ""renda"" (lace)",Breastfeeding Bra With Lace Details,High,Right,English is wrong here
+v2,5782,DE,Error,"""Einkommensdetails"" means income, not lace",Still-BH Mit Spitzendetails,High,Right,"Copies ""Income"""
+v2,5782,FR,Error,"""Revenu"" means income, not lace",Soutien-Gorge D'Allaitement Avec Détails En Dentelle,High,Right,"Copies ""Income"""
+v2,5782,ES,Error,"""Ingresos"" means income, not lace",Sujetador De Lactancia Con Detalles De Encaje,High,Right,"Copies ""Income"""
+v2,5782,ZH,Error,"""收入"" means income, not lace",带有蕾丝细节的哺乳胸罩,High,Right,"Copies ""Income"""
+v2,1934,ZH,Error,"Missing ""wide straps"" feature",宽肩带棉质胸罩,High,Right,"""Wide straps"" is missing"
+v2,7391,EN,Error,"Sub-category is skirts/shorts, not jeans",Men's Shorts With Modern Cutouts,Medium,Wrong,"All names say jeans. The shop sub-category is wrong, not the names"
+v2,7391,PT,Error,"Sub-category is skirts/shorts, not jeans",Shorts Jeans Masculino Com Recortes Modernos,Medium,Wrong,"All names say jeans. The shop sub-category is wrong, not the names"
+v2,7391,DE,Error,"Sub-category is skirts/shorts, not jeans",Herren-Jeansshorts Mit Modernen Ausschnitten,Medium,Wrong,"All names say jeans. The shop sub-category is wrong, not the names"
+v2,7391,FR,Error,"Sub-category is skirts/shorts, not jeans",Short En Jean Masculin Avec Découpes Modernes,Medium,Wrong,"All names say jeans. The shop sub-category is wrong, not the names"
+v2,7391,ES,Error,"Sub-category is skirts/shorts, not jeans",Shorts De Mezclilla Para Hombre Con Recortes Modernos,Medium,Wrong,"All names say jeans. The shop sub-category is wrong, not the names"
+v2,7391,ZH,Error,"Sub-category is skirts/shorts, not jeans",男士现代镂空牛仔短裤,Medium,Wrong,"All names say jeans. The shop sub-category is wrong, not the names"
+v2,5367,DE,Error,"""Ledersack"" means leather sack, not sling bag",Leder-Umhängetasche Mit Verstellbarem Riemen,High,Right,"""Ledersack"" = leather sack"
+v2,276,EN,Error,"Sub-category is pants/jeans, not high collar",Male Jeans With High Waist,Low,Wrong,"""High waist"" is a guess; the Portuguese also says collar. Low confidence was fair"
+v2,276,ES,Error,Untranslated Portuguese phrase left in Spanish,Jeans Masculinos Con Cintura Alta,High,Right,"Flag right (Portuguese text), but the fix invents ""high waist"""
+v2,15118,ZH,Error,"""引擎盖"" means car hood, not garment",经典勃艮第红棉质连帽外套,High,Right,引擎盖 = car bonnet
+v2,12233,EN,Error,"Word-order awkwardness; missing ""with""",Sports Blue Jacquard With Embroidery,Medium,Wrong,"Awkward word order, not an error"
+v2,12233,DE,Error,"Untranslated English words ""Sports"" and ""Blue""",Sport-Jacquard Blau Bestickt,High,Right,"""Blue"" left in English"
+v2,12233,FR,Error,"Untranslated English words ""Sports"" and ""Blue""",Jacquard Bleu Sport Brodé,High,Right,"""Blue"" left in English"
+v2,12233,ES,Error,"Untranslated English words ""Sports"" and ""Blue""",Jacquard Azul Deportivo Bordado,High,Right,"""Sports"" and ""Blue"" left in English"
+v2,12233,ZH,Error,"Untranslated English words ""Jacquard"" and ""Blue""",运动蓝色提花刺绣款,Medium,Right,"Flag right (""Jacquard""), but ""Blue"" was translated"
+v2,10154,EN,Error,"""Loop"" mistranslates ""laço"" (bow/tie)",Streetwear Green Cotton With Bow,Medium,Right,English is wrong here
+v2,10154,DE,Error,"Untranslated English words ""Streetwear"" and ""Green""",Streetwear Grünes Baumwollteil Mit Schleife,Medium,Right,"""Green Cotton"" left in English"
+v2,10154,FR,Error,"Untranslated English word ""Streetwear""",Coton Vert Streetwear Avec Nœud,Medium,Right,"Fix is right (bow). Reason is wrong: ""streetwear"" is used in French"
+v2,10154,ES,Error,"Missing ""Streetwear"" style term",Algodón Verde Urbano Con Lazo,Medium,Right,"Fix is right (bow). Reason is wrong: ""Ropa De Calle"" means streetwear"
+v2,6460,DE,Error,"""Bogen"" means archery bow, not ribbon",Klassischer Türkiser Strick Mit Schleife,High,Right,"""Bogen"" = arc or archery bow; Schleife"
+v2,6460,FR,Error,"""Arc"" means arch/bow weapon, not ribbon",Tricot Turquoise Classique Avec Nœud,High,Right,"""Arc"" = arc or archery bow; nœud"
+v2,6460,ES,Error,"""Arco"" means arch/bow weapon, not ribbon",Tricot Turquesa Clásico Con Lazo,High,Right,"""Arco"" = arch or archery bow; lazo"
+v2,6460,ZH,Error,"""弓"" means archery bow, not ribbon",经典绿松石针织蝴蝶结款,High,Right,三角形 = triangle; 弓 = archery bow
+v2,13507,EN,Error,"Non-existent/mistranslated word ""Burdad"" (embroidered)",Casual Beige Nylon Embroidered,High,Right,English is wrong here
+v2,13507,DE,Error,"Non-existent word ""Burdad"" and untranslated ""Bege""",Lässiges Beige-Nylon Bestickt,High,Right,Copies the garbled English
+v2,13507,FR,Error,"Non-existent word ""Burdad"" and untranslated ""Bege""",Nylon Beige Décontracté Brodé,High,Right,Copies the garbled English
+v2,13507,ZH,Error,"Untranslated English/Portuguese word ""Bege"" and ""Burdad""",休闲米色尼龙刺绣款,High,Right,Copies the garbled English
+v2,14182,EN,Error,"Missing ""printed"" (estampado) feature",Luxurious Printed Silver Linen,High,Right,English is wrong here
+v2,14182,DE,Error,"Missing ""printed"" (estampado) feature",Luxuriöses Bedrucktes Silber-Leinen,High,Right,"Grammar: ""Luxuriöses silbernes"""
+v2,14182,FR,Error,"Non-existent word ""Lécharmane"" and missing ""printed""",Lin Argenté Imprimé Luxueux,High,Right,"""Lécharmane"" is not a word"
+v2,14182,ES,Error,"Missing ""printed"" (estampado) feature",Lino Plateado Estampado De Lujo,High,Right,"Leaves out ""printed"", as the English does (added after the AI found it)"
+v2,14182,ZH,Error,"Missing ""printed"" (estampado) feature",豪华印花银色亚麻款,High,Right,"Leaves out ""printed"", as the English does (added after the AI found it)"
+v2,1605,DE,Error,"""Nach Komfort"" is ungrammatical machine translation",Herren-Mikrofaser-Boxershorts Für Ganztägigen Komfort,High,Right,"""Nach Komfort"" makes no sense; für Komfort"
+v2,1605,ES,Error,Untranslated Portuguese text left in Spanish,Bóxer Masculino De Microfibra Para Todo El Día,High,Right,Portuguese text

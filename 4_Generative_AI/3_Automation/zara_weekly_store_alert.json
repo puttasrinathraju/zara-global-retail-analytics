@@ -1,0 +1,417 @@
+{
+  "name": "Zara weekly store alert",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "run-by-hand",
+      "name": "Run by hand",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "weeks",
+              "triggerAtDay": [
+                1
+              ],
+              "triggerAtHour": 8
+            }
+          ]
+        }
+      },
+      "id": "every-monday-0800",
+      "name": "Every Monday 08:00",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a",
+              "name": "csv_path",
+              "value": "C:/Users/srina/OneDrive/Desktop/wscube/Zara Global Fashion Retail/python_eda/outputs/weekly_store_summary.csv",
+              "type": "string"
+            },
+            {
+              "id": "b",
+              "name": "report_week",
+              "value": "latest",
+              "type": "string"
+            },
+            {
+              "id": "c",
+              "name": "sales_drop_limit_pct",
+              "value": -10,
+              "type": "number"
+            },
+            {
+              "id": "d",
+              "name": "return_rate_limit_pct",
+              "value": 7,
+              "type": "number"
+            },
+            {
+              "id": "e",
+              "name": "send_to",
+              "value": "srinathrajuputta@gmail.com",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "settings",
+      "name": "Settings",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        220,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "fileSelector": "={{ $json.csv_path }}",
+        "options": {}
+      },
+      "id": "read-weekly-csv",
+      "name": "Read weekly CSV",
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1,
+      "position": [
+        440,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "id": "csv-to-rows",
+      "name": "CSV to rows",
+      "type": "n8n-nodes-base.extractFromFile",
+      "typeVersion": 1,
+      "position": [
+        660,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// One row per store for the report week, compared with the same week last year.\n// Tiny example:  2025 week 11 = 80, 2024 week 11 = 100  ->  (80 - 100) / 100 = -20%\nconst s = $('Settings').first().json;\nconst rows = $input.all().map(i => i.json);\nconst num = v => (v === '' || v === null || v === undefined) ? null : Number(v);\n\n// Make one number per week (2025 week 11 -> 202511), so weeks are easy to sort\nconst weekKey = r => Number(r.iso_year) * 100 + Number(r.iso_week);\n\n// Lookup table, like a VLOOKUP key: \"store|year|week\" -> net sales\nconst netSales = new Map(rows.map(r => [`${r['Store ID']}|${r.iso_year}|${r.iso_week}`, num(r.net_sales)]));\n\nconst reportWeek = s.report_week === 'latest'\n  ? Math.max(...rows.map(weekKey))\n  : Number(s.report_week);\n\nconst out = [];\nfor (const r of rows.filter(r => weekKey(r) === reportWeek)) {\n  const now = num(r.net_sales);\n  const before = netSales.get(`${r['Store ID']}|${Number(r.iso_year) - 1}|${r.iso_week}`) ?? null;\n  const change = before ? 100 * (now - before) / before : null;   // null = no sales to compare with\n  const returnRate = 100 * Number(r.units_returned || 0) / Number(r.units_sold);\n\n  const reasons = [];\n  if (change !== null && change < s.sales_drop_limit_pct) reasons.push('net sales down');\n  if (returnRate > s.return_rate_limit_pct) reasons.push('high return rate');\n\n  out.push({ json: {\n    store: r['Store City'],\n    country: r['Store Country'],\n    week: `${r.iso_year} week ${r.iso_week}`,\n    net_sales_usd: Math.round(now),\n    net_sales_last_year_usd: before === null ? null : Math.round(before),\n    change_usd: before === null ? null : Math.round(now) - Math.round(before),\n    change_vs_last_year_pct: change === null ? null : Number(change.toFixed(1)),\n    units_sold: Number(r.units_sold),\n    units_returned: Number(r.units_returned || 0),\n    return_rate_pct: Number(returnRate.toFixed(1)),\n    reason: reasons.join(' and '),\n    exact_change_pct: change,            // the Filter uses the unrounded values\n    exact_return_rate_pct: returnRate,\n  }});\n}\n// Biggest loss in dollars first\nreturn out.sort((a, b) => (a.json.change_usd ?? 0) - (b.json.change_usd ?? 0));"
+      },
+      "id": "compare-with-last-year",
+      "name": "Compare with last year",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        880,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "combinator": "or",
+          "conditions": [
+            {
+              "id": "f1",
+              "leftValue": "={{ $json.exact_change_pct ?? 0 }}",
+              "rightValue": "={{ $('Settings').first().json.sales_drop_limit_pct }}",
+              "operator": {
+                "type": "number",
+                "operation": "lt"
+              }
+            },
+            {
+              "id": "f2",
+              "leftValue": "={{ $json.exact_return_rate_pct }}",
+              "rightValue": "={{ $('Settings').first().json.return_rate_limit_pct }}",
+              "operator": {
+                "type": "number",
+                "operation": "gt"
+              }
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "filter-needs-attention",
+      "name": "Filter: needs attention",
+      "type": "n8n-nodes-base.filter",
+      "typeVersion": 2.2,
+      "position": [
+        1100,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=You are a retail analyst. Write a short note to the manager of the Zara store in {{ $json.store }}, {{ $json.country }}.\n\nDATA for {{ $json.week }} (USD)\n- Net sales: {{ '$' + $json.net_sales_usd.toLocaleString('en-US') }}\n- Net sales, same week last year: {{ $json.net_sales_last_year_usd === null ? 'not in data' : '$' + $json.net_sales_last_year_usd.toLocaleString('en-US') }}\n- Change: {{ ($json.change_usd < 0 ? '-$' : '$') + Math.abs($json.change_usd).toLocaleString('en-US') }} ({{ $json.change_vs_last_year_pct }}%)\n- Units sold: {{ $json.units_sold.toLocaleString('en-US') }}\n- Units returned: {{ $json.units_returned.toLocaleString('en-US') }}\n- Return rate: {{ $json.return_rate_pct }}%\n- Why this store was flagged: {{ $json.reason }}\n- Alert limits: net sales down more than {{ -$('Settings').first().json.sales_drop_limit_pct }}%, or return rate above {{ $('Settings').first().json.return_rate_limit_pct }}%\n\nRULES\n- 60 to 90 words, polite and plain. No subject line, no greeting, no sign-off.\n- Use only the numbers above, written exactly as given. Do not calculate new ones.\n- Say what happened. Do not guess the cause: the data does not show it.\n- End with 2 things the manager could check in the store."
+      },
+      "id": "ai-writes-the-note",
+      "name": "AI writes the note",
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "typeVersion": 1.5,
+      "position": [
+        1320,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "options": {
+          "temperature": 0.2
+        },
+        "modelName": "models/gemini-3.5-flash-lite"
+      },
+      "id": "google-gemini",
+      "name": "Google Gemini",
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        1320,
+        320
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Safety check: every number in the AI note must be in the data we sent.\nconst notes = $input.all();\nconst stores = $('Filter: needs attention').all();\nconst limits = $('Settings').first().json;\nconst clean = t => Number(String(t).replace(/,/g, ''));\n\nreturn notes.map((item, i) => {\n  const d = stores[i].json;\n  const note = String(item.json.text ?? '').trim();\n  const allowed = new Set([\n    d.net_sales_usd, d.net_sales_last_year_usd, d.change_usd, d.change_vs_last_year_pct,\n    d.units_sold, d.units_returned, d.return_rate_pct,\n    limits.sales_drop_limit_pct, limits.return_rate_limit_pct,\n    ...d.week.match(/\\d+/g).map(Number), 1, 2,\n  ].filter(n => n !== null).map(Math.abs));          // \"down 20%\" and -20 are the same number\n\n  const found = (note.match(/\\d[\\d,]*(\\.\\d+)?/g) ?? []).map(clean);\n  const unknown = found.filter(n => !allowed.has(n));\n  return { json: { ...d, note,\n    number_check: note === '' ? 'CHECK: the AI returned no text'\n      : unknown.length === 0 ? 'OK' : 'CHECK: not in the data: ' + unknown.join(', ') } };\n});"
+      },
+      "id": "check-the-numbers",
+      "name": "Check the numbers",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1660,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Put all store notes into one email draft.\nconst rows = $input.all().map(i => i.json);\nconst usd = n => n === null ? 'n/a' : (n < 0 ? '-$' : '$') + Math.abs(n).toLocaleString('en-US');\nconst esc = t => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');\n\nconst table = rows.map(r => `<tr><td>${esc(r.store)}, ${esc(r.country)}</td><td>${usd(r.net_sales_usd)}</td>`\n  + `<td>${usd(r.net_sales_last_year_usd)}</td><td>${r.change_vs_last_year_pct}%</td><td>${r.return_rate_pct}%</td>`\n  + `<td>${esc(r.reason)}</td><td>${esc(r.number_check)}</td></tr>`).join('');\nconst notes = rows.map(r => `<h3>${esc(r.store)}, ${esc(r.country)}</h3><p>${esc(r.note).replace(/\\n/g, '<br>')}</p>`).join('');\nconst toCheck = rows.filter(r => r.number_check !== 'OK').length;\n\nreturn [{ json: {\n  subject: `Store alert, ${rows[0].week}: ${rows.length} stores need attention`,\n  html: `<p>${rows.length} stores passed an alert limit. Biggest loss first. `\n    + `${toCheck === 0 ? 'All numbers in the notes match the data.' : toCheck + ' notes have a number to check before sending.'}</p>`\n    + `<table border=\"1\" cellpadding=\"6\" style=\"border-collapse:collapse\"><tr><th>Store</th><th>Net sales</th>`\n    + `<th>Same week last year</th><th>Change</th><th>Return rate</th><th>Why</th><th>Number check</th></tr>${table}</table>${notes}`,\n} }];"
+      },
+      "id": "build-one-email",
+      "name": "Build one email",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1880,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "draft",
+        "subject": "={{ $json.subject }}",
+        "emailType": "html",
+        "message": "={{ $json.html }}",
+        "options": {
+          "sendTo": "={{ $('Settings').first().json.send_to }}"
+        }
+      },
+      "id": "gmail-draft",
+      "name": "Gmail draft",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.1,
+      "position": [
+        2100,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## Zara weekly store alert\nFlags a store when net sales are down more than 10% on the same week last year, or the return rate is above 7%. Change the limits, week or file in **Settings**.",
+        "width": 640,
+        "height": 160
+      },
+      "id": "note-1",
+      "name": "Note 1",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -40,
+        -200
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## AI part\nGemini gets store totals only, no customer data. **Check the numbers** then compares every number in the note with the data.",
+        "width": 540,
+        "height": 160
+      },
+      "id": "note-2",
+      "name": "Note 2",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1280,
+        -200
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## A person decides\nThis saves a draft. Read it, then send it yourself.",
+        "width": 320,
+        "height": 160
+      },
+      "id": "note-3",
+      "name": "Note 3",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        2040,
+        -200
+      ]
+    }
+  ],
+  "connections": {
+    "Settings": {
+      "main": [
+        [
+          {
+            "node": "Read weekly CSV",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read weekly CSV": {
+      "main": [
+        [
+          {
+            "node": "CSV to rows",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "CSV to rows": {
+      "main": [
+        [
+          {
+            "node": "Compare with last year",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Compare with last year": {
+      "main": [
+        [
+          {
+            "node": "Filter: needs attention",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Filter: needs attention": {
+      "main": [
+        [
+          {
+            "node": "AI writes the note",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI writes the note": {
+      "main": [
+        [
+          {
+            "node": "Check the numbers",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Check the numbers": {
+      "main": [
+        [
+          {
+            "node": "Build one email",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build one email": {
+      "main": [
+        [
+          {
+            "node": "Gmail draft",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Run by hand": {
+      "main": [
+        [
+          {
+            "node": "Settings",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Every Monday 08:00": {
+      "main": [
+        [
+          {
+            "node": "Settings",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Gemini": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI writes the note",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Kolkata"
+  },
+  "active": false,
+  "pinData": {}
+}

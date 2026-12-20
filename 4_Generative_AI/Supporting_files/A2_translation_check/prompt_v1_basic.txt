@@ -1,0 +1,28 @@
+Below are 20 clothing products with their names in 6 languages.
+Compare each PT, DE, FR, ES and ZH name with the English (EN) one. Flag the mistranslations, give a corrected version and a confidence level (High, Medium, Low).
+
+Answer with one line per flagged name and nothing else, in this format:
+Product ID | Language | Problem (max 8 words) | Corrected name | Confidence
+
+| Product ID | Sub-category | EN | PT | DE | FR | ES | ZH |
+|---|---|---|---|---|---|---|---|
+| 5121 | Pajamas | Children'S Pajama With Fluorescent Stars Design | Pijama Infantil Com Desenho De Estrelas Fluorescentes | Kinderpyjama Mit Fluoreszierenden Sternen Design | Pyjama Pour Enfants Avec Conception D'Étoiles Fluorescentes | Pajama Infantil Con Diseño De Estrellas Fluorescentes | 带荧光星设计的儿童睡衣 |
+| 4233 | Baby (0-12 months) | Casual Yellow Wool With Hood | Casual Lã Amarelo Com Capuz | Lässige Gelbe Wolle Mit Kapuze | Laine Jaune Décontractée Avec Capuche | Lana Amarilla Casual Con Capucha | 休闲黄色羊毛与引擎盖 |
+| 3453 | Baby (0-12 months) | Punk Black Velvet With Ruffles | Punk Veludo Preto Com Babados | Punk -Schwarzer Samt Mit Rüschen | Velvet Noir Punk Avec Volants | Velvet Negro Punk Con Volantes | 朋克黑色天鹅绒和荷叶边 |
+| 1429 | Pajamas | Children'S Pajama With Hood Blouse And Fun Print | Pijama Infantil Com Blusa De Capuz E Estampa Divertida | Kinderpyjama Mit Kapuzenbluse Und Lustiger Druck | Pyjama Pour Enfants Avec Chemisier De Capot Et Imprimé Amusant | Pijama Infantil Con Blusa De Capucha Y Impresión Divertida | 儿童睡衣和胡德上衣和有趣的印刷品 |
+| 703 | Coats and Blazers | Stripped Of Silver Denim With Ruffles | Despojado Denim Prateado Com Babados | Aus Silbernen Jeans Mit Rüschen Gestreift | Dépouillé De Denim En Argent Avec Des Volants | Despojado De Mezclilla Plateada Con Volantes | 用荷叶边的银牛仔布 |
+| 652 | Sweaters and Knitwear | Casual Yellow Jeans With Zipper | Casual Jeans Amarelo Com Zíper | Lässige Gelbe Jeans Mit Reißverschluss | Jean Jaune Décontracté Avec Fermeture Éclair | Jeans Amarillos Casuales Con Cremallera | 带拉链的休闲黄色牛仔裤 |
+| 347 | Sportswear | Female Fitness Set | Conjunto De Fitness Feminino | Weibliche Fitness -Set | Ensemble De Fitness Féminin | Conjunto De Fitness Feminino | 女性健身套件 |
+| 2915 | Dresses and Jumpsuits | High-Tech Beige Lace With Hood | High-Tech Renda Bege Com Capuz | High-Tech-Beige-Spitze Mit Kapuze | Dentelle Beige De Haute Technologie Avec Capuche | Encaje Beige De Alta Tecnología Con Capucha | 高科技米色带帽子 |
+| 5782 | Lingerie and Pajamas | Breastfeeding Bra With Income Details | Sutiã De Amamentação Com Detalhes De Renda | Stillen Von Bh Mit Einkommensdetails | Soutien-Gorge D'Allaitement Avec Des Détails De Revenu | Sujetador De Lactancia Con Detalles De Ingresos | 带有收入细节的母乳喂养胸罩 |
+| 1934 | Lingerie and Pajamas | Cotton Bra With Wide Straps | Sutiã De Algodão Com Alças Largas | Baumwoll -Bh Mit Breiten Gurten | Soutien-Gorge En Coton Avec De Larges Sangles | Sujetador De Algodón Con Correas Anchas | 棉胸罩 |
+| 7391 | Skirts and Shorts | Men'S Jeans With Modern Cutouts | Calça Jeans Masculina Com Recortes Modernos | Herren Jeans Mit Modernen Ausschnitten | Jean Masculin Avec Des Découpes Modernes | Jeans Para Hombres Con Recortes Modernos | 男士牛仔裤，现代切口 |
+| 5367 | Accessories | Leather Slingbag With Adjustable Strap | Slingbag De Couro Com Alça Ajustável | Ledersack Mit Verstellbarem Riemen | Sac À Fronde En Cuir Avec Sangle Réglable | Bolsa De Cuero Con Correa Ajustable | 皮革袋装带有可调节皮带 |
+| 276 | Pants and Jeans | Male Jeans With High Collar | Jeans Masculino Com Gola Alta | Männliche Jeans Mit Hohem Kragen | Jeans Masculins Avec Collier Élevé | Jeans Masculino Com Gola Alta | 男牛仔裤高领 |
+| 15118 | Coats and Blazers | Classic Burgundy Cotton With Hood | Clássico Algodão Bordô Com Capuz | Klassische Burgunder -Baumwolle Mit Kapuze | Coton Bordeux Classique Avec Capuche | Algodón Borgoña Clásico Con Capucha | 经典的勃艮第棉带引擎盖 |
+| 12233 | Sweaters and Sweatshirts | Sports Jacquard Blue Embroidered | Esportivo Jacquard Azul Bordado | Sport Jacquard Blue Bestickt | Sports Jacquard Blue Brodé | Sports Jacquard Blue Bordado | 运动Jacquard蓝色绣花 |
+| 10154 | T-shirts and Polos | Streetwear Green Cotton With Loop | Streetwear Algodão Verde Com Laço | Streetwear Green Cotton Mit Schleife | Coton Vert Streetwear Avec Boucle | Algodón Verde De Ropa De Calle Con Bucle | 带环的街头服装绿色棉花 |
+| 6460 | Coats and Blazers | Classic Turquoise Tricot With Bow | Clássico Tricot Turquesa Com Laço | Klassischer Türkiser Tricot Mit Bogen | Tricot Turquoise Classique Avec Arc | Tricot Turquesa Clásico Con Arco | 经典的绿松石三角形与弓 |
+| 13507 | Sweaters and Sweatshirts | Casual Nylon Bege Burdad | Casual Nylon Bege Bordado | Lässige Nylon Bege Burdad | Nylon Décontracté Bege Burdad | Casual Nylon Bege Bordado | 休闲尼龙Bege Burdad |
+| 14182 | Coats and Blazers | Luxurious Silver Linen | Luxuoso Linho Prateado Estampado | Luxuriöser Silberner Leinen | Lécharmane Lin Argenté | Lujoso Lino Plateado | 豪华的银色亚麻 |
+| 1605 | Underwear and Pajamas | Men'S Microfiber Boxer For Comfort All Day | Boxer Masculino De Microfibra Para Conforto O Dia Todo | Herren -Mikrofaserboxer Für Den Ganzen Tag Nach Komfort | Boxer En Microfibre Pour Hommes Pour Le Confort Toute La Journée | Boxer Masculino De Microfibra Para Conforto O Dia Todo | 男士的超细纤维拳击手，整日舒适 |
