@@ -36,7 +36,11 @@ SQL and Python give the same headline numbers. Net sales differ by $33 because o
 - `Zara_SQL_Part1.pptx`: 28 slides with the query, a MySQL Workbench screenshot of the output and the insights for each question; metric definitions are on slide 2
 
 **2_Power_BI**
-- `Zara_Global_Retail_Dashboard.pbix` (185 MB) is too big for a GitHub folder, so it is under [Releases](https://github.com/puttasrinathraju/zara-global-retail-analytics/releases/latest)
+- `Zara_Global_Retail_Dashboard.pbix` (181 MB) is over GitHub's 100 MB file limit, so it is split into three parts: `.pbix.001`, `.pbix.002`, `.pbix.003`. Download all three into one folder, then either open the `.001` file in 7-Zip and choose **Combine files**, or run this in Command Prompt in that folder:
+
+  ```
+  copy /b Zara_Global_Retail_Dashboard.pbix.001 + Zara_Global_Retail_Dashboard.pbix.002 + Zara_Global_Retail_Dashboard.pbix.003 Zara_Global_Retail_Dashboard.pbix
+  ```
 - `Zara_Dashboard_Screenshots_and_Insights.pdf`: a screenshot of each page with its insight note
 - `screenshots/`: the same six pages as PNG files
 
